@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Newsletter</title>
+    <link rel="stylesheet" href="/frontend/styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> <!-- Link para os ícones do Font Awesome -->
+    <script src="/frontend/scripts/script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <section class="newsletter-card">
+            <div id="form-container">
+                <div class="wrapper-flex">
+                    <div class="newsletter-content">
+                        <header class="newsletter-header">
+                            <h1>Inscreva-se agora!</h1>
+                            <p>Preencha o formulário abaixo para se inscrever e comece a receber nossas atualizações
+                                diretamente em sua caixa de entrada.</p>
+
+                            <ul class="benefit-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i> <!-- ícone de check do font awesome -->
+                                    <span class="benefit-txt">
+                                        <!-- torna o strong um unico elemento em linha no flexbox, sem ele estava quebrando a linha -->
+                                        <strong>Guias e Tutoriais:</strong> Aprenda como implementar e otimizar soluções
+                                        de IoT para sua empresa.
+                                    </span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span class="benefit-txt">
+                                        <strong>Notícias e Tendências:</strong> Fique por dentro das últimas novidades e
+                                        avanços no mundo do IoT.
+                                    </span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <span class="benefit-txt">
+                                        <strong>Ofertas e Promoções:</strong> Receba ofertas especiais e promoções
+                                        exclusivas para assinantes da nossa newsletter.
+                                    </span>
+                                </li>
+                            </ul>
+                        </header>
+
+                        <form id="subscribe-form" method="POST">
+
+                            <label for="email-input">E-mail</label>
+                            <input type="email" id="email-input" name="email" placeholder="email@email.com" required />
+
+                            <button type="submit">Inscrever-se</button>
+                        </form>
+                        <a href="unsubscribe.html" class="unsubscribe-link">Deseja se descadastrar?</a> <!-- link para a página de descadastro -->
+
+                        <p id="message-feedback" role="status"></p> <!-- Mensagem de feedback para o usuário que vem em resposta do backend -->
+                    </div>
+
+                    <aside class="newsletter-illustration">
+                        <img src="/frontend/assets/Imagem.png" alt="Ilustração logo da Mindtech">
+                        <img src="/frontend/assets/logo-mindtech.svg" alt="logo-mindtech" class="illustration-logo">
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

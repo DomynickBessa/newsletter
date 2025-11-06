@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descadastro da Newsletter</title>
+    <link rel="stylesheet" href="/frontend/styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="/frontend/scripts/unsubscribe.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <section class="newsletter-card">
+            <div id="form-container">
+                <div class="wrapper-flex">
+                    <div class="newsletter-content">
+
+                        <header class="newsletter-header">
+                            <h1>Descadastrar</h1>
+                            <p>Lamentamos que esteja considerando deixar a nossa comunidade.</p>
+                            <p>Para confirmar a remoção permanente do seu e-mail da nossa newsletter, por favor, insira
+                                seu endereço abaixo.</p>
+
+                            <form id="unsubscribe-form" method="POST">
+
+                                <label for="email-input-unsubscribe">E-mail:</label>
+                                <input type="email" id="email-input-unsubscribe" name="email"
+                                    placeholder="email@email.com" required />
+
+                                <button type="submit">Confirmar Descadastro</button>
+                            </form>
+
+                            <p id="message-feedback" role="status"></p> <!-- Mensagem de feedback para o usuário -->
+                            <a href="index.html" class="unsubscribe-link">Voltar para a inscrição</a>
+                    </div>
+
+                    <aside class="newsletter-illustration">
+                        <img src="/frontend/assets/Imagem.png" alt="Ilustração logo da Mindtech">
+                        <img src="/frontend/assets/logo-mindtech.svg" alt="logo-mindtech" class="illustration-logo">
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

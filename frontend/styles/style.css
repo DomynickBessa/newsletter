@@ -1,0 +1,338 @@
+:root {
+    --color-dark-blue: #092456;
+    --color-primary-blue: #165CDE;
+    --color-light-blue: #CADDFF;
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+
+    --font-primary: 'Inter', sans-serif;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Estilos do corpo */
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-dark-blue);
+    color: var(--color-white);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.newsletter-header {
+    margin-bottom: 30px;
+    /* Espaçamento antes do formulário */
+}
+
+.newsletter-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-white);
+    margin: 10px;
+}
+
+.newsletter-header p {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--color-white);
+    line-height: 1.5;
+    margin: 20px;
+}
+
+.newsletter-card {
+    /* card principal */
+    background-color: var(--color-black);
+    border-radius: 20px;
+    padding: 32px;
+    max-width: 900px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+.wrapper-flex {
+    /* Contêiner Flex para as duas colunas */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+/* Coluna 1: Conteúdo da Newsletter (Esquerda) */
+.newsletter-content {
+    flex: 1;
+    /* Permite que esta coluna ocupe metade do espaço disponível */
+    min-width: 0;
+}
+
+/* Coluna 2: Ilustração (Direita) */
+.newsletter-illustration {
+    position: relative;
+    /* Faz com que o logo possa ser posicionado em cima desse contêiner */
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.newsletter-illustration img {
+    max-width: 120%;
+    height: auto;
+    margin-top: -10px;
+}
+
+.newsletter-illustration .illustration-logo {
+    position: absolute;
+    /* Posiciona o logo dentro da ilustração */
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centraliza horizontalmente */
+    width: 100px;
+    height: auto;
+    opacity: 0.8;
+}
+
+/* Lista de Benefícios */
+.benefit-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.benefit-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--color-white);
+    line-height: 1.4;
+}
+
+
+.benefit-list li .fas {
+    color: var(--color-primary-blue);
+    font-size: 18px;
+    margin-right: 10px;
+    margin-top: 3px;
+}
+
+/* Formulário de Inscrição */
+#subscribe-form {
+    display: flex;
+    flex-direction: column;
+    /* Coloca Label, Input e Button em colunas */
+    margin-top: 30px;
+}
+
+#subscribe-form label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-white);
+    margin-bottom: 8px;
+}
+
+/* Input (Campo de E-mail) */
+#email-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: var(--color-white);
+    color: var(--color-black);
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+}
+
+#email-input::placeholder {
+    color: #9c9c9c;
+}
+
+#subscribe-form button[type="submit"] {
+    width: 100%;
+    padding: 18px 20px;
+    background-color: var(--color-primary-blue);
+    color: var(--color-white);
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#subscribe-form button[type="submit"]:hover {
+    background-color: #124bab;
+}
+
+/* Estilos do contêiner de sucesso */
+#success-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: var(--color-white);
+    padding: 60px 40px;
+    box-sizing: border-box;
+}
+
+.success-icon {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+    margin-top: -40px;
+}
+
+#success-container h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-white);
+    margin: 15px;
+}
+
+#success-container p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-white);
+    max-width: 450px;
+    margin: 40px;
+}
+
+.mindtech-logo {
+    width: 160px;
+    height: auto;
+}
+
+/* Estilos para mensagens de feedback */
+#message-feedback {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.error {
+    color: #ff5050;
+}
+
+.success {
+    color: #4CAF50;
+}
+
+/* unsubscribe */
+#email-input-unsubscribe {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+
+    background-color: var(--color-white);
+    color: var(--color-black);
+
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+#email-input::placeholder {
+    color: #9c9c9c;
+}
+
+.unsubscribe-link {
+    color: var(--color-light-blue);
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.unsubscribe-link:hover {
+    color: var(--color-white);
+    text-decoration: underline;
+}
+
+#unsubscribe-form button[type="submit"] {
+    width: 100%;
+    padding: 18px 20px;
+    background-color: var(--color-primary-blue);
+    color: var(--color-white);
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#unsubscribe-form button[type="submit"]:hover {
+    background-color: #124bab;
+}
